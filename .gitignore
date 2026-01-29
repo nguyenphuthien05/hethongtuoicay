@@ -1,0 +1,5 @@
+# Bỏ qua file chạy
+spws_app
+
+# Bỏ qua thư mục cài đặt của VS Code
+.vscode/
